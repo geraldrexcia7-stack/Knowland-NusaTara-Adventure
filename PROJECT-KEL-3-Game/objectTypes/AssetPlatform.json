@@ -1,0 +1,63 @@
+{
+	"name": "AssetPlatform",
+	"plugin-id": "Sprite",
+	"sid": 442011140544856,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "jumpthru",
+			"name": "Jumpthru",
+			"sid": 856992332058582
+		},
+		{
+			"behaviorId": "solid",
+			"name": "Solid",
+			"sid": 993450156771526
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 3415,
+						"height": 455,
+						"originX": 0.5,
+						"originY": -1.1120879120879121,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 5266143,
+						"collisionPoly": {
+							"points": [
+								0.00029282576866764275,
+								0,
+								0.9997071742313324,
+								0,
+								0.9997071742313324,
+								0.9978021978021978,
+								0.00029282576866764275,
+								0.9978021978021978
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 450483951329988,
+				"name": "Default",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

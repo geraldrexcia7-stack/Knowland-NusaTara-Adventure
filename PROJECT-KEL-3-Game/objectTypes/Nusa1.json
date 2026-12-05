@@ -1,0 +1,70 @@
+{
+	"name": "Nusa1",
+	"plugin-id": "Sprite",
+	"sid": 920469308444005,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 2048,
+						"height": 2048,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 6714649,
+						"collisionPoly": {
+							"points": [
+								0.5185546875,
+								0.00830078125,
+								0.6123046875,
+								0.033203125,
+								0.75244140625,
+								0.12939453125,
+								0.77783203125,
+								0.21142578125,
+								0.791015625,
+								0.30322265625,
+								0.72705078125,
+								0.83984375,
+								0.6435546875,
+								0.9921875,
+								0.572265625,
+								0.9921875,
+								0.36083984375,
+								0.96533203125,
+								0.3173828125,
+								0.8466796875,
+								0.24072265625,
+								0.2890625,
+								0.2666015625,
+								0.14794921875,
+								0.3056640625,
+								0.1025390625
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 468899143489501,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

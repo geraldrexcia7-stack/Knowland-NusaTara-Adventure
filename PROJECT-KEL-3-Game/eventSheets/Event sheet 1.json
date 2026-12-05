@@ -1,0 +1,72 @@
+{
+	"name": "Event sheet 1",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Keyboard",
+					"sid": 542945975792135,
+					"parameters": {
+						"key": 39
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-mirrored",
+					"objectClass": "Tara",
+					"sid": 534174128619155,
+					"parameters": {
+						"state": "mirrored"
+					}
+				},
+				{
+					"id": "set-double-jump",
+					"objectClass": "Tara",
+					"sid": 568164078371705,
+					"behaviorType": "Platform",
+					"parameters": {
+						"state": "enabled"
+					}
+				}
+			],
+			"sid": 158598979482178
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Keyboard",
+					"sid": 188897470838179,
+					"parameters": {
+						"key": 37
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-mirrored",
+					"objectClass": "Tara",
+					"sid": 706045515187187,
+					"parameters": {
+						"state": "not-mirrored"
+					}
+				},
+				{
+					"id": "set-double-jump",
+					"objectClass": "Tara",
+					"sid": 241077569891727,
+					"behaviorType": "Platform",
+					"parameters": {
+						"state": "enabled"
+					}
+				}
+			],
+			"sid": 957378648073906
+		}
+	],
+	"sid": 410383264711201
+}
